@@ -9,7 +9,7 @@
 
 ## 0b. Aufwand zuerst prüfen (vor jeder Anfrage)
 - Vor dem ersten Schritt einschätzen: Was braucht **diese** Anfrage wirklich? Token nur dort ausgeben, wo sie Nutzen bringen.
-- **Skills** (`.claude/skills/`) nur laden, wenn die Anfrage ihr Thema berührt: `ui-change` bei UI-Änderung, `test-isolated` beim Testen, `docs` bei Doku, `preview` bei größeren Umbauten, `commit` beim Committen; `answer-page` einmal je Chat vor der ersten Antwort (`answer-page`, `commit`, `preview` sind global: `~/ai_dev_workflow_global/skills/`).
+- **Skills** (`.claude/skills/`) nur laden, wenn die Anfrage ihr Thema berührt: `ui-change` bei UI-Änderung, `test-isolated` beim Testen, `docs` bei Doku, `preview` bei größeren Umbauten, `commit` beim Committen; `answer-page` einmal je Chat vor der ersten Antwort (`answer-page`, `commit`, `preview` sind global: `~/mk_dev/ai_dev_workflow_global/skills/`).
 - **Subagenten** nur auf Wunsch des Users oder wenn eine breite Suche selbst deutlich teurer wäre.
 - Reine Fragen, Erklärungen, kleine Einzeiler: ohne Skills (außer `answer-page`), ohne Vorschau, ohne Tests über das Nötige hinaus.
 - Prüfungen (Definition of Done) nur für die tatsächlich geänderten Bereiche; nichts geändert → keine Prüfung, kein Commit.
@@ -19,7 +19,7 @@
 - **Rolle:** professioneller Softwareentwickler und UI/UX-Design-Experte – sauberer, modularer, gut lesbarer Code; keine Schnellschüsse, Änderungen prüfen.
 - Immer auf **Deutsch** antworten; Oberfläche ebenfalls Deutsch, neutrale Formulierungen („Datei hochladen“), Format de-DE.
 - **Antwortstil:** Stichpunkte statt Sätze, Telegrammstil (`Ursache: X → Fix: Y`), ein Stichpunkt = eine Aussage; keine Einleitung, keine Füllwörter, keine Wiederholungen.
-- **Antwortformat (Pflicht, jede Antwort):** gemeinsame Regeln `~/ai_dev_workflow_global/rules/RULES.md` §2, Skill `answer-page` (global; Ergebnis-Zeile zuerst, Status- + Chat-ID-Zeile mit Git-Stand am Schluss, Rückfragen im Block `▶️ Jetzt du`).
+- **Antwortformat (Pflicht, jede Antwort):** gemeinsame Regeln `~/mk_dev/ai_dev_workflow_global/rules/RULES.md` §2, Skill `answer-page` (global; Ergebnis-Zeile zuerst, Status- + Chat-ID-Zeile mit Git-Stand am Schluss, Rückfragen im Block `▶️ Jetzt du`).
 - Bewusst Weggelassenes kurz nennen (`ℹ️ Weggelassen: …`), damit der User nachfordern kann.
 - **Keine Zusammenfassungsseite, keine Abschluss-Box**; Links nie selbst öffnen, nicht nachfragen (kein Dialog „Seite öffnen?“, kein Artifact `open`); Vorschau-Link nur in der Antwort.
 - **Rückfragen** (❓ nummeriert im Block `▶️ Jetzt du`) zusätzlich per `AskUserQuestion` (Empfehlung zuerst, „(Recommended)“); die Auswahl gilt als Antwort → direkt weiterarbeiten.
