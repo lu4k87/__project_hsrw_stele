@@ -23,7 +23,7 @@ description: Isoliert testen im Stele CMS, ohne die Instanz des Users (Port 8090
   `google-chrome --headless=new --no-sandbox --hide-scrollbars --lang=de-DE --remote-debugging-port=192xx --user-data-dir=<scratchpad>/chrome --disable-background-timer-throttling --disable-renderer-backgrounding`
 - `--lang=de-DE` ist Pflicht, sonst zeigen Datums-/Zeitfelder `mm/dd/yyyy` bzw. `AM/PM`.
 - CDP-Bausteine wiederverwenden: `Browser`, `Page`, `Shooter` (Maskierung), `login`, `api` aus `docs/screenshots.py` (`sys.path.insert(0, 'docs')`, `import screenshots`). `websocket-client` ist in `requirements-dev.txt`; pyppeteer nicht verwenden (veraltet, startet aktuelles Chrome nicht).
-- Prüfen: keine Konsolenfehler (`Runtime.exceptionThrown`, `console.error`), kein waagrechtes Scrollen (`scrollWidth <= clientWidth`) bei 1920 · 1280 · 768 · 390 px, Hell + Dunkel (`localStorage['stelecms.theme']` vor dem Laden setzen).
+- Prüfen: keine Konsolenfehler (`Runtime.exceptionThrown`, `console.error`), kein waagrechtes Scrollen (`scrollWidth <= clientWidth`) bei 3440 · 1920 (1280 · 768 erst am Zwischenstand, `RULES.md` §3) · 390 px, Hell + Dunkel (`localStorage['stelecms.theme']` vor dem Laden setzen).
 - SPA-Routen: nach der Anmeldung einmal neu laden, dann `location.hash = '/media'` (gleiche URL mit anderem Hash lädt nicht neu).
 - Hohe Ausschnitte: Fenster vergrößern statt `fullPage` – die feste Kopfleiste überdeckt sonst den oberen Rand.
 

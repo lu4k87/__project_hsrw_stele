@@ -48,7 +48,7 @@ Web-CMS für eine digitale Stele (Hochformat 1080 × 1920, Touch, Chrome im Kios
 - Verbindlich: SPEC §11.2 (ISO 9241-110, WCAG 2.2 AA) und `web/admin/README.md`.
 - Farben, Abstände, Radien, Schriftgrößen nur über die Variablen aus `css/tokens.css`; Hell **und** Dunkel prüfen.
 - Farbe nie allein (Status = Icon + Text); keine graue Schrift, Kontrast ≥ 4,5:1, Schrift ≥ 14 px, Klickziele ≥ 32 px (Touch ≥ 44 px).
-- Nichts überlappt; Flow-Layouts (Flexbox/Grid mit `gap`); responsiv von 1920 px bis 768 px, nutzbar bis 390 px, kein waagrechtes Scrollen.
+- Nichts überlappt; Flow-Layouts (Flexbox/Grid mit `gap`); responsiv von 1920 px bis 768 px, nutzbar bis 390 px, kein waagrechtes Scrollen; in der Entwicklung nur 21:9 + 16:9 bauen und prüfen, die Stele selbst in ihrer eigenen Auflösung, alles Schmalere am Zwischenstand (`RULES.md` §3).
 - Eine Hauptaktion pro Ansicht; zerstörende Aktionen mit Bestätigungsdialog; fehlende Rechte → Aktion ausblenden.
 - Größere Umbauten (Layout, Farbkonzept, neue Leisten) erst als Vorschau (Skill `preview`) mit dem User abstimmen, dann Code; Checkliste im Skill `ui-change`. Skripte des globalen Skills `preview` hier mit `.venv/bin/python` starten, Testinstanz für Vorschau-Screenshots auf Port `18096`.
 

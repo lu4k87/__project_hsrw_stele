@@ -34,7 +34,7 @@ description: Vorgehen und Checkliste für Änderungen an Admin-Oberfläche, Vorf
 
 ## Prüfen vor „fertig“ (Skill `test-isolated`)
 - [ ] Testinstanz + Headless Chrome: keine Konsolenfehler
-- [ ] 1920 · 1280 · 768 · 390 px ohne waagrechtes Scrollen, nichts überlappt
+- [ ] 21:9 + 16:9, erst am Zwischenstand auch 1280 · 768 · 390 px (`RULES.md` §3): ohne waagrechtes Scrollen, nichts überlappt
 - [ ] Hell + Dunkel, Kontrast der neuen Farben geprüft
 - [ ] Zoom 80–150 % (Kopfleiste) bricht das Layout nicht
 - [ ] Rollen mit weniger Rechten (Autor, Betrachter) sehen keine unerlaubten Aktionen
